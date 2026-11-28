@@ -124,6 +124,9 @@
   <a href="https://www.instagram.com/j0rge_33/" target="_blank">
     <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white">
   </a>
+  <a href="https://www.youtube.com/@j0rg3_33" target="_blank">
+    <img src="https://img.shields.io/badge/-YouTube-%23FF0000?style=for-the-badge&logo=youtube&logoColor=white">
+  </a>
   <a href="mailto:bublitzjorge3@gmail.com">
     <img src="https://img.shields.io/badge/-Gmail-%23D14836?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
