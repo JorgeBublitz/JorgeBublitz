@@ -16,7 +16,7 @@
 
 ## 👋 Sobre Mim
 
-<img align="right" src="assets/profile-hero.jpg" width="320" alt="Jorge Bublitz" />
+<img align="right" src="assets/profile-hero.gif" width="260" alt="Luffy Gear 5" />
 
 Olá! Sou o **Jorge Bublitz**, estudante de **Ciência da Computação no UNIPÊ** (João Pessoa, PB) e desenvolvedor backend focado em **Node.js, TypeScript e Python**.
 
