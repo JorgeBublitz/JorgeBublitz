@@ -1,23 +1,55 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:026e00,100:007acc&height=200&section=header&text=Jorge%20Bublitz&fontSize=80&fontColor=ffffff&animation=fadeIn" alt="Header Banner">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0b5ed7,100:059669&height=180&section=header&text=Jorge%20Bublitz&fontSize=64&fontColor=ffffff&desc=Backend%20Developer%20%E2%80%A2%20Node.js%20%7C%20TypeScript%20%7C%20Python&descAlignY=72&animation=fadeIn" alt="Jorge Bublitz — Backend Developer">
 </div>
+
+<p align="center">
+  <a href="https://github.com/JorgeBublitz/Matrify-Showcase">
+    <img src="https://img.shields.io/badge/Projeto%20Principal-Matrify%20Showcase-059669?style=for-the-badge&logo=github&logoColor=white" alt="Matrify Showcase" />
+  </a>
+  <a href="https://tcc-matrify.vercel.app">
+    <img src="https://img.shields.io/badge/App%20ao%20Vivo-tcc--matrify.vercel.app-0b5ed7?style=for-the-badge&logo=vercel&logoColor=white" alt="Matrify Live" />
+  </a>
+  <a href="https://www.linkedin.com/in/jorgebublitz6/">
+    <img src="https://img.shields.io/badge/LinkedIn-jorgebublitz6-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
 ## 👋 Sobre Mim
 
-<table border="0">
-  <tr>
-    <td width="60%" valign="top">
-      <p align="left">
-        Olá! Sou o <strong>Jorge Bublitz</strong>, estudante de Ciência da Computação no UNIPÊ (João Pessoa, PB) e desenvolvedor backend com <strong>Node.js, TypeScript e Python</strong>.
-        <br><br>
-        Construo APIs REST com <strong>Prisma e PostgreSQL</strong>, autenticação JWT e testes automatizados, e cuido do deploy com <strong>Docker e GitHub Actions</strong>. No TCC, desenvolvo em equipe o Matrify, um sistema de planejamento de roadmaps com backend em Fastify e um motor de alocação em Python/FastAPI.
-      </p>
-    </td>
-    <td width="40%" align="center" valign="middle">
-      <img src="https://i.pinimg.com/originals/ec/5f/37/ec5f377a267f9e999a5f4b13bd0fb102.gif" width="100%" style="border-radius: 10px; display: block;">
-    </td>
-  </tr>
-</table>
+<img align="right" src="assets/profile-hero.jpg" width="320" alt="Jorge Bublitz" />
+
+Olá! Sou o **Jorge Bublitz**, estudante de **Ciência da Computação no UNIPÊ** (João Pessoa, PB) e desenvolvedor backend focado em **Node.js, TypeScript e Python**.
+
+Construo APIs REST em camadas com **Fastify/Express, Prisma e PostgreSQL**, autenticação segura via **JWT + cookies `httpOnly`**, testes automatizados e pipelines de CI/CD com **Docker e GitHub Actions**.
+
+No TCC, desenvolvo em equipe o **[Matrify](https://github.com/JorgeBublitz/Matrify-Showcase)** — uma plataforma de planejamento de roadmaps por capacidade baseada na **Matriz Bublitz de Carga Estrutural**, unindo backend em **Fastify/TypeScript**, motor de alocação em **Python/FastAPI**, frontend em **React** e **PostgreSQL com RLS**.
+
+<br clear="right" />
+
+---
+
+## ⭐ Projeto em Destaque — Matrify (v3)
+
+> **[📂 Ver Showcase, Arquitetura e Prints](https://github.com/JorgeBublitz/Matrify-Showcase)** &nbsp;·&nbsp; **[🚀 Acessar Plataforma](https://tcc-matrify.vercel.app)** &nbsp;·&nbsp; **[🎥 Demonstrações no YouTube](https://www.youtube.com/@j0rg3_33)**
+
+Plataforma corporativa de planejamento e execução de roadmaps de software que substitui estimativas arbitrárias por **capacidade produtiva real das equipes**:
+
+- **Matriz Bublitz + v3:** fases classificadas na escala discreta `2..21` pts + modo opcional **SRE / Manutenção (`1 pt`)**, com capacidade livre inteira por equipe (`1..500` pts/período, `Math.ceil`) e **Calculadora por Composição de Squad** (`Jr=5 · Pl=8 · Sr=12` pts/sprint).
+- **Motor Matemático Determinístico:** microserviço *stateless* em **Python/FastAPI** separado das operações transacionais ACID no backend **Node/Fastify + Prisma**.
+- **Operação, Versionamento e Calibração:** Gantt interativo, pausas/retomadas auditáveis, comparador visual de versões (`v1..vN`) e calibração histórica real por períodos finalizados.
+- **Qualidade & Segurança:** **901 testes automatizados** (Backend, Motor Python e Frontend), cookies `httpOnly` com `Path=/api/auth`, detecção de reuso de refresh token, RBAC e PostgreSQL RLS.
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python%20%2F%20FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL%20RLS-316192?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Testes-901%20passing-059669?style=flat-square" />
+</p>
+
+---
 
 ## 🛠️ Tecnologias & Ferramentas
 
@@ -26,24 +58,20 @@
   <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" />
   <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" />
+  <img src="https://img.shields.io/badge/fastify-%23000000.svg?style=for-the-badge&logo=fastify&logoColor=white" />
   <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" />
   <img src="https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white" />
   <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/fastify-%23000000.svg?style=for-the-badge&logo=fastify&logoColor=white" />
   <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
   <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi" />
 </p>
 
-### **Mobile:**
+### **Mobile & Qualidade / Deploy:**
 <p align="left">
   <img src="https://img.shields.io/badge/flutter-%2302569B.svg?style=for-the-badge&logo=flutter&logoColor=white" />
   <img src="https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white" />
-</p>
-
-### **Qualidade & Deploy:**
-<p align="left">
   <img src="https://img.shields.io/badge/vitest-%236E9F18.svg?style=for-the-badge&logo=vitest&logoColor=white" />
-  <img src="https://img.shields.io/badge/swagger-%2385EA2D.svg?style=for-the-badge&logo=swagger&logoColor=black" />
+  <img src="https://img.shields.io/badge/pytest-%230A9EDC.svg?style=for-the-badge&logo=pytest&logoColor=white" />
   <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white" />
   <img src="https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white" />
@@ -51,20 +79,13 @@
 </p>
 
 ### **Especialidades:**
-* 🔐 **Autenticação JWT** (refresh token com rotação, revogação e rate limiting) e controle de acesso por perfil (RBAC).
-* 🏗️ **APIs REST** em camadas, com validação (Zod), tratamento de erros centralizado e documentação Swagger/OpenAPI.
-* ✅ **Testes de integração** e CI com GitHub Actions.
+* 🔐 **Segurança & Auth:** JWT com refresh token rotativo, detecção de reuso, cookies `httpOnly`, rate limiting e RBAC.
+* 🏗️ **APIs REST & Arquitetura:** validação em fronteira (Zod / Pydantic v2), transações ACID, tratamento centralizado de erros e OpenAPI.
+* ✅ **Qualidade & Entrega:** testes unitários, de integração e E2E com pipelines de CI no GitHub Actions.
 
-## 📌 Destaques do GitHub
+---
 
-<div align="center">
-  <a href="https://tcc-matrify.vercel.app">
-    <img src="https://img.shields.io/badge/%E2%AD%90_Matrify-TCC_em_equipe_(c%C3%B3digo_privado)-026e00?style=for-the-badge" alt="Matrify">
-  </a>
-  <br>
-  <sub>Planejamento de roadmaps que distribui tarefas conforme a capacidade de cada equipe · Fastify/TypeScript + motor de alocação em Python/FastAPI + PostgreSQL, Docker e CI</sub>
-</div>
-<br>
+## 📌 Outros Projetos no GitHub
 
 <table>
   <tr>
@@ -120,7 +141,7 @@
 <div align="left">
   <a href="https://www.linkedin.com/in/jorgebublitz6/" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a> 
+  </a>
   <a href="https://www.instagram.com/j0rge_33/" target="_blank">
     <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white">
   </a>
@@ -133,5 +154,5 @@
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:026e00,100:007acc&height=100&section=footer" alt="Footer Banner">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0b5ed7,100:059669&height=90&section=footer" alt="Footer Banner">
 </div>
