@@ -90,60 +90,62 @@ Plataforma corporativa de planejamento e execução de roadmaps de software que 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/JorgeBublitz/Sustema_NodeJs">🏥 Sustema</a></h4>
-      <p>API de gestão hospitalar: pacientes, agendamentos com equipes de vários profissionais e RBAC com 4 perfis (admin, recepção, médico, enfermagem).</p>
-      <img src="https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white" height="20"> <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" height="20"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" height="20">
+      <h4><a href="https://github.com/JorgeBublitz/sustema-hospital-api">🏥 Sustema Hospital API</a></h4>
+      <p>API de gestão hospitalar: pacientes, agendamentos multiprofissionais, RBAC (4 perfis), Swagger e Docker Compose.</p>
+      <img src="https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white" height="20"> <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" height="20"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" height="20">
       <br>
-      <a href="https://github.com/JorgeBublitz/Sustema_NodeJs/actions/workflows/ci.yml"><img src="https://github.com/JorgeBublitz/Sustema_NodeJs/actions/workflows/ci.yml/badge.svg" height="18"></a>
+      <a href="https://github.com/JorgeBublitz/sustema-hospital-api/actions/workflows/ci.yml"><img src="https://github.com/JorgeBublitz/sustema-hospital-api/actions/workflows/ci.yml/badge.svg" height="18"></a>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/JorgeBublitz/TrackFlix_API">🎬 TrackFlix API</a></h4>
-      <p>Backend de app de filmes e séries: favoritos, watchlist, histórico, comentários e amigos. JWT com refresh token rotativo e 31 endpoints.</p>
-      <img src="https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white" height="20"> <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" height="20"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" height="20">
+      <h4><a href="https://github.com/JorgeBublitz/trackflix-api">🎬 TrackFlix API</a></h4>
+      <p>Backend de filmes e séries: favoritos, watchlist, histórico, comentários e amigos. JWT rotativo, 31 endpoints, Swagger e Docker.</p>
+      <img src="https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white" height="20"> <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" height="20"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" height="20">
       <br>
-      <a href="https://github.com/JorgeBublitz/TrackFlix_API/actions/workflows/ci.yml"><img src="https://github.com/JorgeBublitz/TrackFlix_API/actions/workflows/ci.yml/badge.svg" height="18"></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/JorgeBublitz/ApiPetora">🐾 ApiPetora</a></h4>
-      <p>Gestão de petshop com clínica veterinária: tutores, pets, consultas e agendamentos, com controle de acesso por perfil (gerente e veterinário).</p>
-      <img src="https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white" height="20"> <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" height="20"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" height="20">
-      <br>
-      <a href="https://github.com/JorgeBublitz/ApiPetora/actions/workflows/ci.yml"><img src="https://github.com/JorgeBublitz/ApiPetora/actions/workflows/ci.yml/badge.svg" height="18"></a>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/JorgeBublitz/ApiLogin-Node.Js">🔐 Auth API</a></h4>
-      <p>API de autenticação reutilizável: cadastro, login, refresh token com rotação e revogação — base do fluxo de auth usado nos outros projetos.</p>
-      <img src="https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white" height="20"> <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" height="20"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" height="20">
-      <br>
-      <a href="https://github.com/JorgeBublitz/ApiLogin-Node.Js/actions/workflows/ci.yml"><img src="https://github.com/JorgeBublitz/ApiLogin-Node.Js/actions/workflows/ci.yml/badge.svg" height="18"></a>
+      <a href="https://github.com/JorgeBublitz/trackflix-api/actions/workflows/ci.yml"><img src="https://github.com/JorgeBublitz/trackflix-api/actions/workflows/ci.yml/badge.svg" height="18"></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/JorgeBublitz/AppAnimeWiki">📱 AnimeWiki</a></h4>
-      <p>Catálogo de animes e mangás com personagens e dubladores, consumindo a API pública do MyAnimeList (Jikan).</p>
-      <img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white" height="20">
+      <h4><a href="https://github.com/JorgeBublitz/petora-vet-api">🐾 Petora Vet API</a></h4>
+      <p>Gestão de petshop com clínica veterinária: tutores, pets, consultas e agendamentos com RBAC, Swagger e Docker Compose.</p>
+      <img src="https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white" height="20"> <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" height="20"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" height="20">
       <br>
-      <a href="https://github.com/JorgeBublitz/AppAnimeWiki/actions/workflows/ci.yml"><img src="https://github.com/JorgeBublitz/AppAnimeWiki/actions/workflows/ci.yml/badge.svg" height="18"></a>
+      <a href="https://github.com/JorgeBublitz/petora-vet-api/actions/workflows/ci.yml"><img src="https://github.com/JorgeBublitz/petora-vet-api/actions/workflows/ci.yml/badge.svg" height="18"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/JorgeBublitz/node-jwt-auth-api">🔐 Node JWT Auth API</a></h4>
+      <p>Serviço reutilizável de autenticação JWT: cadastro, login, refresh token com rotação/revogação, Swagger e Docker.</p>
+      <img src="https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white" height="20"> <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" height="20"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" height="20">
+      <br>
+      <a href="https://github.com/JorgeBublitz/node-jwt-auth-api/actions/workflows/ci.yml"><img src="https://github.com/JorgeBublitz/node-jwt-auth-api/actions/workflows/ci.yml/badge.svg" height="18"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/JorgeBublitz/animewiki-flutter">📱 AnimeWiki Flutter</a></h4>
+      <p>Catálogo mobile de animes, mangás, personagens e dubladores com Jikan v4 e fallback automático via AniList GraphQL.</p>
+      <img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white" height="20"> <img src="https://img.shields.io/badge/GraphQL-E10098?logo=graphql&logoColor=white" height="20">
+      <br>
+      <a href="https://github.com/JorgeBublitz/animewiki-flutter/actions/workflows/ci.yml"><img src="https://github.com/JorgeBublitz/animewiki-flutter/actions/workflows/ci.yml/badge.svg" height="18"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/JorgeBublitz/bilheteria-api">🎟️ Bilheteria API</a></h4>
+      <p>API de reserva concorrente de ingressos em TypeScript/Express 5 validada sob 200 requisições simultâneas, Docker e CI.</p>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Express%205-000000?logo=express&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" height="20">
+      <br>
+      <a href="https://github.com/JorgeBublitz/bilheteria-api/actions/workflows/ci.yml"><img src="https://github.com/JorgeBublitz/bilheteria-api/actions/workflows/ci.yml/badge.svg" height="18"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/JorgeBublitz/nexus-tech">🛒 Nexus Tech (.NET 8)</a></h4>
+      <p>API REST de e-commerce em C# / .NET 8 com gestão de produtos e pedidos, Swagger/OpenAPI, testes automatizados e Docker.</p>
+      <img src="https://img.shields.io/badge/.NET%208-512BD4?logo=dotnet&logoColor=white" height="20"> <img src="https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" height="20">
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/JorgeBublitz/busca-inteligente-labs">🔎 Busca Inteligente Labs</a></h4>
-      <p>Motores de busca em Python: TF-IDF do zero, busca híbrida BM25 + embeddings e triagem semântica de textos.</p>
+      <p>Motores de busca em Python: TF-IDF do zero, busca híbrida BM25 + embeddings e triagem semântica por ramo de estudo.</p>
       <img src="https://img.shields.io/badge/Python-3670A0?logo=python&logoColor=ffdd54" height="20"> <img src="https://img.shields.io/badge/scikit--learn-F7931E?logo=scikit-learn&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white" height="20">
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/JorgeBublitz/bilheteria-projeto-final">🎟️ Bilheteria</a></h4>
-      <p>Sistema de bilheteria e gestão de eventos em TypeScript com controle de ingressos, regras de negócio e testes automatizados.</p>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white" height="20">
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/JorgeBublitz/nexus-tech">🛒 Nexus Tech (.NET 8)</a></h4>
-      <p>API REST de e-commerce em C# / .NET 8 para gestão de produtos e pedidos, demonstrando versatilidade além do ecossistema JS/Python.</p>
-      <img src="https://img.shields.io/badge/.NET%208-512BD4?logo=dotnet&logoColor=white" height="20"> <img src="https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white" height="20">
     </td>
   </tr>
 </table>
