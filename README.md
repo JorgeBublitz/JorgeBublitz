@@ -28,16 +28,16 @@ No TCC, desenvolvo em equipe o **[Matrify](https://github.com/JorgeBublitz/Matri
 
 ---
 
-## ⭐ Projeto em Destaque — Matrify (v3)
+## ⭐ Projeto em Destaque — Matrify (v3.1)
 
 > **[📂 Ver Showcase, Arquitetura e Prints](https://github.com/JorgeBublitz/Matrify-Showcase)** &nbsp;·&nbsp; **[🚀 Acessar Plataforma](https://tcc-matrify.vercel.app)** &nbsp;·&nbsp; **[🎥 Demonstrações no YouTube](https://www.youtube.com/@j0rg3_33)**
 
 Plataforma corporativa de planejamento e execução de roadmaps de software que substitui estimativas arbitrárias por **capacidade produtiva real das equipes**:
 
-- **Matriz Bublitz + v3:** fases classificadas na escala discreta `2..21` pts + modo opcional **SRE / Manutenção (`1 pt`)**, com capacidade livre inteira por equipe (`1..500` pts/período, `Math.ceil`) e **Calculadora por Composição de Squad** (`Jr=5 · Pl=8 · Sr=12` pts/sprint).
-- **Motor Matemático Determinístico:** microserviço *stateless* em **Python/FastAPI** separado das operações transacionais ACID no backend **Node/Fastify + Prisma**.
-- **Operação, Versionamento e Calibração:** Gantt interativo, pausas/retomadas auditáveis, comparador visual de versões (`v1..vN`) e calibração histórica real por períodos finalizados.
-- **Qualidade & Segurança:** **901 testes automatizados** (Backend, Motor Python e Frontend), cookies `httpOnly` com `Path=/api/auth`, detecção de reuso de refresh token, RBAC e PostgreSQL RLS.
+- **Matriz Bublitz + v3.1:** fases classificadas na escala discreta `2..21` pts + modo opcional **SRE / Manutenção (`1 pt`)**, capacidade livre inteira por equipe (`1..500` pts/período, `Math.ceil`) e **Calculadora por Composição de Squad** (`Jr=5 · Pl=8 · Sr=12` pts/sprint).
+- **Motor Matemático Determinístico:** microserviço *stateless* em **Python/FastAPI** separado das operações transacionais ACID no backend **Node/Fastify + Prisma**, com bloqueios `SELECT ... FOR UPDATE` e `409 Conflict` em concorrência.
+- **Roadmap Studio & Calibração:** Gantt estilo Linear/Notion com barras proporcionais, pausas/retomadas auditáveis com histórico de prioridade por fatia, comparador de versões (`v1..vN`), exportação PNG/PDF executiva e i18n 100% (`pt-BR`, `en-US`, `es-ES`).
+- **Qualidade & DevSecOps (`11/11` CI):** **901 testes automatizados** + **8 jornadas E2E Playwright** + **OWASP ZAP DAST**, **Semgrep**, **Bandit**, **Trivy**, **Gitleaks**, `21/21` tabelas com **PostgreSQL RLS**, `16/16` constraints `CHECK` validadas e `9` *partial indexes*.
 
 <p align="left">
   <img src="https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white" />
@@ -46,7 +46,7 @@ Plataforma corporativa de planejamento e execução de roadmaps de software que 
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL%20RLS-316192?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Testes-901%20passing-059669?style=flat-square" />
+  <img src="https://img.shields.io/badge/Testes-901%20%2B%208%20E2E-059669?style=flat-square" />
 </p>
 
 ---
@@ -132,6 +132,18 @@ Plataforma corporativa de planejamento e execução de roadmaps de software que 
       <h4><a href="https://github.com/JorgeBublitz/busca-inteligente-labs">🔎 Busca Inteligente Labs</a></h4>
       <p>Motores de busca em Python: TF-IDF do zero, busca híbrida BM25 + embeddings e triagem semântica de textos.</p>
       <img src="https://img.shields.io/badge/Python-3670A0?logo=python&logoColor=ffdd54" height="20"> <img src="https://img.shields.io/badge/scikit--learn-F7931E?logo=scikit-learn&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white" height="20">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/JorgeBublitz/bilheteria-projeto-final">🎟️ Bilheteria</a></h4>
+      <p>Sistema de bilheteria e gestão de eventos em TypeScript com controle de ingressos, regras de negócio e testes automatizados.</p>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white" height="20">
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/JorgeBublitz/nexus-tech">🛒 Nexus Tech (.NET 8)</a></h4>
+      <p>API REST de e-commerce em C# / .NET 8 para gestão de produtos e pedidos, demonstrando versatilidade além do ecossistema JS/Python.</p>
+      <img src="https://img.shields.io/badge/.NET%208-512BD4?logo=dotnet&logoColor=white" height="20"> <img src="https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white" height="20">
     </td>
   </tr>
 </table>
