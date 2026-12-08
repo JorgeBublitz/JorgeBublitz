@@ -137,26 +137,26 @@ Plataforma corporativa de planejamento e execução de roadmaps de software que 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/JorgeBublitz/bilheteria-api">🎟️ Bilheteria API</a></h4>
-      <p>API de reserva concorrente de ingressos em TypeScript/Express 5 validada sob 200 requisições simultâneas, Docker e CI.</p>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Express%205-000000?logo=express&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" height="20">
+      <h4><a href="https://github.com/JorgeBublitz/Bilheteria-API">🎟️ Bilheteria-API — Distributed Ticketing Engine</a></h4>
+      <p>Motor distribuído de reserva de ingressos em TypeScript/Express 5 com Idempotency-Key concorrente, Seat Hold TTL, Transactional Outbox + DLQ, Prometheus/Grafana, Docker e k6.</p>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Redis%20%2F%20RabbitMQ-DC382D?logo=redis&logoColor=white" height="20"> <img src="https://img.shields.io/badge/k6-7D64FF?logo=k6&logoColor=white" height="20">
       <br>
-      <a href="https://github.com/JorgeBublitz/bilheteria-api/actions/workflows/ci.yml"><img src="https://github.com/JorgeBublitz/bilheteria-api/actions/workflows/ci.yml/badge.svg" height="18"></a>
+      <a href="https://github.com/JorgeBublitz/Bilheteria-API/actions/workflows/ci.yml"><img src="https://github.com/JorgeBublitz/Bilheteria-API/actions/workflows/ci.yml/badge.svg" height="18"></a>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/JorgeBublitz/nexus-tech">🛒 Nexus Tech (.NET 8)</a></h4>
-      <p>API REST de e-commerce em C# / .NET 8 com gestão de produtos e pedidos, Swagger/OpenAPI, testes automatizados e Docker.</p>
+      <h4><a href="https://github.com/JorgeBublitz/Nexus-Tech">🛒 Nexus-Tech (.NET 8)</a></h4>
+      <p>API REST de e-commerce em C# / .NET 8 com gestão de produtos e pedidos, Swagger/OpenAPI, 10 testes xUnit e Docker multi-stage.</p>
       <img src="https://img.shields.io/badge/.NET%208-512BD4?logo=dotnet&logoColor=white" height="20"> <img src="https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" height="20">
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/JorgeBublitz/busca-inteligente-labs">🔎 Busca Inteligente Labs</a></h4>
-      <p>Motores de busca em Python: TF-IDF do zero, busca híbrida BM25 + embeddings e triagem semântica por ramo de estudo.</p>
+      <h4><a href="https://github.com/JorgeBublitz/Busca-Inteligente-Labs">🔎 Busca-Inteligente-Labs</a></h4>
+      <p>Motores de busca em Python: TF-IDF do zero, busca híbrida BM25 + embeddings e triagem semântica com Streamlit.</p>
       <img src="https://img.shields.io/badge/Python-3670A0?logo=python&logoColor=ffdd54" height="20"> <img src="https://img.shields.io/badge/scikit--learn-F7931E?logo=scikit-learn&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white" height="20">
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/JorgeBublitz/pokedex-api">⚡ Pokédex API (FastAPI)</a></h4>
+      <h4><a href="https://github.com/JorgeBublitz/Pokedex-API">⚡ Pokedex-API (FastAPI)</a></h4>
       <p>API REST assíncrona em Python + FastAPI + Pydantic v2 integrada à PokéAPI, com testes pytest, headers de segurança, Docker e CI.</p>
       <img src="https://img.shields.io/badge/Python-3670A0?logo=python&logoColor=ffdd54" height="20"> <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" height="20">
     </td>
