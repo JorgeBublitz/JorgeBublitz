@@ -6,6 +6,9 @@
   <a href="https://github.com/JorgeBublitz/Matrify-Showcase">
     <img src="https://img.shields.io/badge/Projeto%20Principal-Matrify%20Showcase-059669?style=for-the-badge&logo=github&logoColor=white" alt="Matrify Showcase" />
   </a>
+  <a href="https://github.com/JorgeBublitz/AniPulse-Showcase">
+    <img src="https://img.shields.io/badge/App%20Mobile-AniPulse%20Showcase-7C5CFF?style=for-the-badge&logo=flutter&logoColor=white" alt="AniPulse Showcase" />
+  </a>
   <a href="https://tcc-matrify.vercel.app">
     <img src="https://img.shields.io/badge/App%20ao%20Vivo-tcc--matrify.vercel.app-0b5ed7?style=for-the-badge&logo=vercel&logoColor=white" alt="Matrify Live" />
   </a>
@@ -122,12 +125,17 @@ Plataforma corporativa de planejamento e execução de roadmaps de software que 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/JorgeBublitz/animewiki-flutter">📱 AnimeWiki Flutter</a></h4>
-      <p>Catálogo mobile de animes, mangás, personagens e dubladores com Jikan v4 e fallback automático via AniList GraphQL.</p>
-      <img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white" height="20"> <img src="https://img.shields.io/badge/GraphQL-E10098?logo=graphql&logoColor=white" height="20">
-      <br>
-      <a href="https://github.com/JorgeBublitz/animewiki-flutter/actions/workflows/ci.yml"><img src="https://github.com/JorgeBublitz/animewiki-flutter/actions/workflows/ci.yml/badge.svg" height="18"></a>
+      <h4><a href="https://github.com/JorgeBublitz/AniPulse-Showcase">📱 AniPulse — Letterboxd de Animes (Showcase)</a></h4>
+      <p>App Flutter + Supabase (Auth, Google OAuth, RLS) com Diário cronológico, Top 4 Favoritos, Listas ranqueadas, dubladores PT-BR, Offline-First LRU e APK 12 MB.</p>
+      <img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white" height="20"> <img src="https://img.shields.io/badge/GraphQL-E10098?logo=graphql&logoColor=white" height="20">
     </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/JorgeBublitz/TaskTrack">✅ TaskTrack (Full-Stack)</a></h4>
+      <p>Gerenciador de tarefas full-stack com JWT, prioridades, tags, prazos, drag-and-drop persistido e tema claro/escuro em Express 5, MongoDB e React.</p>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Express%205-000000?logo=express&logoColor=white" height="20"> <img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white" height="20"> <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" height="20">
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/JorgeBublitz/bilheteria-api">🎟️ Bilheteria API</a></h4>
       <p>API de reserva concorrente de ingressos em TypeScript/Express 5 validada sob 200 requisições simultâneas, Docker e CI.</p>
@@ -135,17 +143,22 @@ Plataforma corporativa de planejamento e execução de roadmaps de software que 
       <br>
       <a href="https://github.com/JorgeBublitz/bilheteria-api/actions/workflows/ci.yml"><img src="https://github.com/JorgeBublitz/bilheteria-api/actions/workflows/ci.yml/badge.svg" height="18"></a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/JorgeBublitz/nexus-tech">🛒 Nexus Tech (.NET 8)</a></h4>
       <p>API REST de e-commerce em C# / .NET 8 com gestão de produtos e pedidos, Swagger/OpenAPI, testes automatizados e Docker.</p>
       <img src="https://img.shields.io/badge/.NET%208-512BD4?logo=dotnet&logoColor=white" height="20"> <img src="https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" height="20">
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/JorgeBublitz/busca-inteligente-labs">🔎 Busca Inteligente Labs</a></h4>
       <p>Motores de busca em Python: TF-IDF do zero, busca híbrida BM25 + embeddings e triagem semântica por ramo de estudo.</p>
       <img src="https://img.shields.io/badge/Python-3670A0?logo=python&logoColor=ffdd54" height="20"> <img src="https://img.shields.io/badge/scikit--learn-F7931E?logo=scikit-learn&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white" height="20">
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/JorgeBublitz/pokedex-api">⚡ Pokédex API (FastAPI)</a></h4>
+      <p>API REST assíncrona em Python + FastAPI + Pydantic v2 integrada à PokéAPI, com testes pytest, headers de segurança, Docker e CI.</p>
+      <img src="https://img.shields.io/badge/Python-3670A0?logo=python&logoColor=ffdd54" height="20"> <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" height="20">
     </td>
   </tr>
 </table>
