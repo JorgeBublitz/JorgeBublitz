@@ -7,7 +7,7 @@
     <img src="https://img.shields.io/badge/Projeto%20Principal-Matrify%20Showcase-059669?style=for-the-badge&logo=github&logoColor=white" alt="Matrify Showcase" />
   </a>
   <a href="https://github.com/JorgeBublitz/AniPulse-Showcase">
-    <img src="https://img.shields.io/badge/App%20Mobile-AniPulse%20Showcase-7C5CFF?style=for-the-badge&logo=flutter&logoColor=white" alt="AniPulse Showcase" />
+    <img src="https://img.shields.io/badge/App_Mobile-AniPulse_Showcase-7C5CFF?style=for-the-badge&logo=flutter&logoColor=white" alt="AniPulse Showcase" />
   </a>
   <a href="https://tcc-matrify.vercel.app">
     <img src="https://img.shields.io/badge/App%20ao%20Vivo-tcc--matrify.vercel.app-0b5ed7?style=for-the-badge&logo=vercel&logoColor=white" alt="Matrify Live" />
