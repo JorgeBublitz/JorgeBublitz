@@ -131,8 +131,10 @@ Plataforma corporativa de planejamento e execução de roadmaps de software que 
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/JorgeBublitz/TaskTrack">✅ TaskTrack (Full-Stack)</a></h4>
-      <p>Gerenciador de tarefas full-stack com JWT, prioridades, tags, prazos, drag-and-drop persistido e tema claro/escuro em Express 5, MongoDB e React.</p>
+      <p>Gerenciador de tarefas full-stack com JWT, rate limiting, testes de integração anti-IDOR, drag-and-drop persistido e tema claro/escuro em Express 5, MongoDB e React.</p>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Express%205-000000?logo=express&logoColor=white" height="20"> <img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white" height="20"> <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" height="20">
+      <br>
+      <a href="https://github.com/JorgeBublitz/TaskTrack/actions/workflows/ci.yml"><img src="https://github.com/JorgeBublitz/TaskTrack/actions/workflows/ci.yml/badge.svg" height="18"></a>
     </td>
   </tr>
   <tr>
@@ -152,14 +154,28 @@ Plataforma corporativa de planejamento e execução de roadmaps de software que 
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/JorgeBublitz/Busca-Inteligente-Labs">🔎 Busca-Inteligente-Labs</a></h4>
-      <p>Motores de busca em Python: TF-IDF do zero, busca híbrida BM25 + embeddings e triagem semântica com Streamlit.</p>
+      <p>Motores de busca em Python: TF-IDF do zero, busca híbrida BM25 + embeddings, métricas offline (Recall@k, MRR, NDCG@k), pytest e CI.</p>
       <img src="https://img.shields.io/badge/Python-3670A0?logo=python&logoColor=ffdd54" height="20"> <img src="https://img.shields.io/badge/scikit--learn-F7931E?logo=scikit-learn&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white" height="20">
+      <br>
+      <a href="https://github.com/JorgeBublitz/Busca-Inteligente-Labs/actions/workflows/ci.yml"><img src="https://github.com/JorgeBublitz/Busca-Inteligente-Labs/actions/workflows/ci.yml/badge.svg" height="18"></a>
     </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/JorgeBublitz/Noite-Carmesim">🧛 Noite-Carmesim (Kotlin / Android)</a></h4>
+      <p>Jogo nativo de dedução social gótica em Kotlin + Jetpack Compose + Room, com motor determinístico de regras e 5 suítes JUnit no CI.</p>
+      <img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white" height="20">
+      <br>
+      <a href="https://github.com/JorgeBublitz/Noite-Carmesim/actions/workflows/ci.yml"><img src="https://github.com/JorgeBublitz/Noite-Carmesim/actions/workflows/ci.yml/badge.svg" height="18"></a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/JorgeBublitz/Pokedex-API">⚡ Pokedex-API (FastAPI)</a></h4>
       <p>API REST assíncrona em Python + FastAPI + Pydantic v2 integrada à PokéAPI, com testes pytest, headers de segurança, Docker e CI.</p>
       <img src="https://img.shields.io/badge/Python-3670A0?logo=python&logoColor=ffdd54" height="20"> <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" height="20">
+      <br>
+      <a href="https://github.com/JorgeBublitz/Pokedex-API/actions/workflows/ci.yml"><img src="https://github.com/JorgeBublitz/Pokedex-API/actions/workflows/ci.yml/badge.svg" height="18"></a>
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
