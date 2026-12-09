@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0b5ed7,100:059669&height=180&section=header&text=Jorge%20Bublitz&fontSize=64&fontColor=ffffff&desc=Backend%20Developer%20%E2%80%A2%20Node.js%20%7C%20TypeScript%20%7C%20Python&descAlignY=72&animation=fadeIn" alt="Jorge Bublitz — Backend Developer">
 </div>
 
@@ -134,8 +134,8 @@ Plataforma corporativa de planejamento e execução de roadmaps de software que 
       <a href="https://github.com/JorgeBublitz/Busca-Inteligente-Labs/actions/workflows/ci.yml"><img src="https://github.com/JorgeBublitz/Busca-Inteligente-Labs/actions/workflows/ci.yml/badge.svg" height="18"></a>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/JorgeBublitz/Noite-Carmesim">🧛 Noite-Carmesim (Kotlin / Android)</a></h4>
-      <p>Jogo nativo de dedução social gótica em Kotlin + Jetpack Compose + Room, com motor determinístico de regras e 5 suítes JUnit no CI.</p>
+      <h4><a href="https://github.com/JorgeBublitz/Noite-Carmesim">🎭 Entre Máscaras — Noite Carmesim (Kotlin / Android)</a></h4>
+      <p>Jogo presencial (pass-and-play) de dedução social em Kotlin + Jetpack Compose + Room, com 36 classes, 4 facções, blefes, presságios da lua e 6 suítes JUnit no CI.</p>
       <img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white" height="20">
       <br>
       <a href="https://github.com/JorgeBublitz/Noite-Carmesim/actions/workflows/ci.yml"><img src="https://github.com/JorgeBublitz/Noite-Carmesim/actions/workflows/ci.yml/badge.svg" height="18"></a>
