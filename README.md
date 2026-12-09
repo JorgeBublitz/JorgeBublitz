@@ -134,11 +134,11 @@ Plataforma corporativa de planejamento e execução de roadmaps de software que 
       <a href="https://github.com/JorgeBublitz/Busca-Inteligente-Labs/actions/workflows/ci.yml"><img src="https://github.com/JorgeBublitz/Busca-Inteligente-Labs/actions/workflows/ci.yml/badge.svg" height="18"></a>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/JorgeBublitz/Noite-Carmesim">🎭 Entre Máscaras — Noite Carmesim (Kotlin / Android)</a></h4>
+      <h4><a href="https://github.com/JorgeBublitz/Entre-Mascaras">🎭 Entre Máscaras — Noite Carmesim (Kotlin / Android)</a></h4>
       <p>Jogo presencial (pass-and-play) de dedução social em Kotlin + Jetpack Compose + Room, com 36 classes, 4 facções, blefes, presságios da lua e 6 suítes JUnit no CI.</p>
       <img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white" height="20"> <img src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white" height="20">
       <br>
-      <a href="https://github.com/JorgeBublitz/Noite-Carmesim/actions/workflows/ci.yml"><img src="https://github.com/JorgeBublitz/Noite-Carmesim/actions/workflows/ci.yml/badge.svg" height="18"></a>
+      <a href="https://github.com/JorgeBublitz/Entre-Mascaras/actions/workflows/ci.yml"><img src="https://github.com/JorgeBublitz/Entre-Mascaras/actions/workflows/ci.yml/badge.svg" height="18"></a>
     </td>
   </tr>
   <tr>
