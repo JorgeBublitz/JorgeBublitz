@@ -17,6 +17,10 @@
   </a>
 </p>
 
+> Estudante de Ciência da Computação na UNIPÊ (2023–2027), João Pessoa/PB.  
+> Desenvolvedor Back-end (**Node.js/TypeScript** e **Python/FastAPI**) · Buscando estágio ou vaga júnior.  
+> Projeto principal: **[Matrify](https://github.com/JorgeBublitz/Matrify-Showcase)** — plataforma de planejamento de roadmaps por capacidade.
+
 ## 👋 Sobre Mim
 
 <img align="right" src="assets/profile-hero.gif" width="260" alt="Luffy Gear 5" />
