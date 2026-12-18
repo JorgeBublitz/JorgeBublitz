@@ -18,7 +18,7 @@ Olá! Sou o **Jorge Bublitz**, graduando em **Ciência da Computação no UNIPÊ
 
 Projeto e evoluo sistemas com foco em **consistência de dados, concorrência e resiliência**: APIs REST em camadas (**Fastify/Express, Prisma, PostgreSQL e MongoDB**), coordenação distribuída (**Redis Lua, RabbitMQ, Transactional Outbox/Inbox**), segurança (**JWT com hash SHA-256, rotação atômica e PostgreSQL RLS**) e pipelines de **CI/CD com Docker e GitHub Actions** (11 repositórios públicos com CI).
 
-No TCC, desenvolvi em equipe o **[Matrify](https://github.com/JorgeBublitz/Matrify-Showcase)** — uma plataforma de planejamento de roadmaps por capacidade baseada na **Matriz Bublitz de Carga Estrutural**, unindo backend em **Fastify/TypeScript**, motor de alocação em **Python/FastAPI**, frontend em **React** e **PostgreSQL com RLS**. O TCC foi aprovado em novembro de 2026 e a metodologia foi publicada na **Revista MundoPM nº 120 (p. 20)**.
+No TCC, desenvolvi em equipe o **[Matrify](https://github.com/JorgeBublitz/Matrify-Showcase)** — uma plataforma de planejamento de roadmaps por capacidade baseada na **Matriz Bublitz de Carga Estrutural**, unindo backend em **Fastify/TypeScript**, motor de alocação em **Python/FastAPI**, frontend em **React** e **PostgreSQL com RLS**. O TCC foi aprovado em novembro de 2026, utilizando como fonte a metodologia publicada na **Revista MundoPM nº 120 (p. 20–27)**.
 
 <br clear="right" />
 
