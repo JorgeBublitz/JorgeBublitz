@@ -6,7 +6,7 @@
 
 > Graduando em Ciência da Computação na UNIPÊ (2023–2027, conclusão prevista para julho de 2027), João Pessoa/PB.
 
-> Desenvolvedor Back-end (**Node.js/TypeScript** e **Python/FastAPI**) · Buscando estágio ou vaga júnior · Inglês básico.
+> Desenvolvedor Back-end (**Node.js/TypeScript** e **Python/FastAPI**) · Em busca de oportunidade como desenvolvedor backend júnior ou estagiário — presencial em João Pessoa ou remoto · Inglês básico (leitura técnica com apoio de ferramentas).
 
 > Projeto principal: **[Matrify](https://github.com/JorgeBublitz/Matrify-Showcase)** — plataforma de planejamento de roadmaps por capacidade, em produção na **v3.2.0**.
 
