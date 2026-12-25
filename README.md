@@ -8,7 +8,7 @@
 
 > Desenvolvedor Back-end (**Node.js/TypeScript** e **Python/FastAPI**) · Em busca de oportunidade como desenvolvedor backend júnior ou estagiário — presencial em João Pessoa ou remoto · Inglês básico (leitura técnica com apoio de ferramentas).
 
-> Projeto principal: **[Matrify](https://github.com/JorgeBublitz/Matrify-Showcase)** — plataforma de planejamento de roadmaps por capacidade, em produção na **v3.2.0**.
+> Projeto principal: **[Matrify](https://github.com/JorgeBublitz/Matrify-Showcase)** — plataforma de planejamento de roadmaps por capacidade, em produção na **v4.0.5**.
 
 ## 👋 Sobre Mim
 
@@ -18,13 +18,13 @@ Olá! Sou o **Jorge Bublitz**, graduando em **Ciência da Computação no UNIPÊ
 
 Projeto e evoluo sistemas com foco em **consistência de dados, concorrência e resiliência**: APIs REST em camadas (**Fastify/Express, Prisma, PostgreSQL e MongoDB**), coordenação distribuída (**Redis Lua, RabbitMQ, Transactional Outbox/Inbox**), segurança (**JWT com hash SHA-256, rotação atômica e PostgreSQL RLS**) e pipelines de **CI/CD com Docker e GitHub Actions** (11 repositórios públicos com CI).
 
-No TCC, desenvolvi em equipe o **[Matrify](https://github.com/JorgeBublitz/Matrify-Showcase)** — uma plataforma de planejamento de roadmaps por capacidade baseada na **Matriz Bublitz de Carga Estrutural**, unindo backend em **Fastify/TypeScript**, motor de alocação em **Python/FastAPI**, frontend em **React** e **PostgreSQL com RLS**. O TCC foi aprovado em novembro de 2026, utilizando como fonte a metodologia publicada na **Revista MundoPM nº 120 (p. 20–27)**.
+No TCC, desenvolvi em equipe o **[Matrify](https://github.com/JorgeBublitz/Matrify-Showcase)** — uma plataforma de planejamento de roadmaps por capacidade baseada na **Matriz Bublitz de Carga Estrutural**, unindo backend em **Fastify/TypeScript**, motor de alocação em **Python/FastAPI**, frontend em **React** e **PostgreSQL com RLS**. O TCC, com desenvolvimento iniciado em 15 de abril de 2026, foi aprovado com nota máxima em novembro de 2026, utilizando como fonte externa a metodologia publicada na **Revista MundoPM nº 120 (p. 20–27)** — Jorge não é autor da Matriz Bublitz.
 
 <br clear="right" />
 
 ---
 
-## ⭐ Projeto em Destaque — Matrify (v3.2.0)
+## ⭐ Projeto em Destaque — Matrify (v4.0.5)
 
 > **[📂 Ver Showcase, Arquitetura e Prints](https://github.com/JorgeBublitz/Matrify-Showcase)** · **[🚀 Acessar Plataforma](https://tcc-matrify.vercel.app)** · **[🧪 Testar grátis (Plano Free)](https://tcc-matrify.vercel.app/cadastro)** · **[📖 Docs da API Pública](https://tcc-matrify.vercel.app/docs)** · **[📰 Artigo — MundoPM nº 120](https://projectdesignmanagement.com.br/produto/revista120/)** · **[🎥 Demonstrações no YouTube](https://www.youtube.com/@j0rg3_33)**
 
@@ -40,7 +40,7 @@ Plataforma corporativa de planejamento e execução de roadmaps de software que 
 
 - **API Pública v1 (v3.2):** `POST /api/v1/public/roadmaps/plan` via `X-API-Key`/`Bearer` (até 5 chaves em hash SHA-256), cota mensal unificada entre site e API, rate limit distribuído em **Upstash Redis** (10 req/min), borda **Cloudflare Workers** e documentação interativa em `/docs`.
 
-- **Qualidade & DevSecOps (11 gates):** **943 verificações automatizadas** (935 testes — 755 backend Vitest + 99 motor Python pytest + 81 frontend — + **8 jornadas E2E Playwright**), **OWASP ZAP DAST**, **Semgrep**, **Bandit**, **Trivy**, **Gitleaks**, `24/24` tabelas com **PostgreSQL RLS**, `16/16` constraints `CHECK` validadas e `9` *partial indexes*.
+- **Qualidade & DevSecOps (11 gates):** **1.050+ verificações automatizadas** (1.048 testes — 857 backend Vitest + 99 motor Python pytest + 92 frontend — + **8 jornadas E2E Playwright**), **OWASP ZAP DAST**, **Semgrep**, **Bandit**, **Trivy**, **Gitleaks**, `25/25` tabelas com **PostgreSQL RLS**, `16/16` constraints `CHECK` validadas e `9` *partial indexes*.
 
 ![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -48,7 +48,7 @@ Plataforma corporativa de planejamento e execução de roadmaps de software que 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 ![PostgreSQL RLS](https://img.shields.io/badge/PostgreSQL%20RLS-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Testes-943 verificações](https://img.shields.io/badge/Testes-943%20verifica%C3%A7%C3%B5es%20(935%20%2B%208%20E2E)-059669?style=flat-square)
+![Testes-1.050+ verificações](https://img.shields.io/badge/Testes-1050%2B%20verifica%C3%A7%C3%B5es%20(935%20%2B%208%20E2E)-059669?style=flat-square)
 
 ---
 
